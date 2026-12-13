@@ -24,8 +24,6 @@ These rules apply to all repositories of the [myturna](https://github.com/myturn
 > 5. **No compensation.** You receive no payment or other compensation for the contribution unless Turna agrees to it separately in writing.
 > 6. **Further documents.** You will sign any further documents that Turna reasonably requests to confirm or record this assignment.
 > 7. **Language.** If the English, Russian and Kyrgyz versions of these terms differ, the English version prevails.
->
-> *This text is a template. A lawyer must review it before it is relied on.*
 
 ### Русский
 
@@ -40,8 +38,6 @@ These rules apply to all repositories of the [myturna](https://github.com/myturn
 > 5. **Без вознаграждения.** Вы не получаете оплаты или иного вознаграждения за вклад, если Turna не согласует это отдельно в письменной форме.
 > 6. **Дополнительные документы.** Вы подпишете любые дополнительные документы, которые Turna обоснованно запросит для подтверждения или оформления этой передачи.
 > 7. **Язык.** Если английская, русская и кыргызская версии этих условий расходятся, преимущество имеет английская версия.
->
-> *Этот текст является шаблоном. Прежде чем на него полагаться, его должен проверить юрист.*
 
 ### Кыргызча
 
@@ -56,5 +52,3 @@ These rules apply to all repositories of the [myturna](https://github.com/myturn
 > 5. **Акысыз.** Turna өзүнчө жазуу жүзүндө макулдашпаса, салым үчүн сиз эч кандай акы же башка сыйакы албайсыз.
 > 6. **Кошумча документтер.** Turna бул өткөрүп берүүнү ырастоо же тариздөө үчүн негиздүү түрдө сураган бардык кошумча документтерге кол коёсуз.
 > 7. **Тил.** Эгер бул шарттардын англисче, орусча жана кыргызча нускаларынын ортосунда айырма болсо, англисче нускасы артыкчылыкка ээ.
->
-> *Бул текст үлгү болуп саналат. Ага таянуудан мурун аны юрист текшериши керек.*
